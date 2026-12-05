@@ -11,7 +11,7 @@ Given location attributes and pairwise distances, IOIFormer estimates the OD flo
 - a **gated FFN** for nonlinear feature transformation.
 
 <p align="center">
-  <img src="assets/architecture.png" alt="IOIFormer architecture" width="100%">
+  <img src="assets/architecture.png" alt="IOIFormer architecture" width="600">
 </p>
 
 ## Requirements
@@ -77,7 +77,7 @@ Here, `N` is the number of zones in a city. The preprocessing pipeline concatena
 The evaluation routine reports OD-matrix metrics including CPC, RMSE, NRMSE, MAE, MAPE, SMAPE, cosine similarity, and Jensen-Shannon divergences for inflow, outflow, and OD-flow distributions. See [`utils/metrics.py`](utils/metrics.py) for their implementations.
 
 <p align="center">
-  <img src="assets/results.png" alt="Ground-truth and predicted OD flows" width="95%">
+  <img src="assets/results.png" alt="Ground-truth and predicted OD flows" width="300">
 </p>
 
 ## Repository Structure
